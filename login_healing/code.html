@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Healing - Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#ffd6a4",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#2a6767",
+                        "on-tertiary-fixed-variant": "#643f00",
+                        "secondary": "#4b6626",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#d9dad9",
+                        "surface-container": "#edeeed",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#e1e3e2",
+                        "primary": "#0c5252",
+                        "tertiary-fixed": "#ffddb5",
+                        "on-secondary-fixed-variant": "#354e0f",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed": "#002020",
+                        "tertiary-container": "#865704",
+                        "on-primary-container": "#abe8e7",
+                        "on-secondary-fixed": "#112000",
+                        "primary-fixed-dim": "#95d1d1",
+                        "tertiary-fixed-dim": "#fabb65",
+                        "surface-container-low": "#f3f4f3",
+                        "on-secondary-container": "#516d2b",
+                        "on-secondary": "#ffffff",
+                        "inverse-surface": "#2e3131",
+                        "primary-container": "#2d6a6a",
+                        "inverse-primary": "#95d1d1",
+                        "on-tertiary-fixed": "#2a1800",
+                        "error": "#ba1a1a",
+                        "outline": "#707978",
+                        "primary-fixed": "#b1eeed",
+                        "on-surface-variant": "#3f4848",
+                        "surface-bright": "#f9f9f8",
+                        "inverse-on-surface": "#f0f1f0",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed-variant": "#074f4f",
+                        "secondary-container": "#cdee9d",
+                        "tertiary": "#674100",
+                        "secondary-fixed": "#cdee9d",
+                        "secondary-fixed-dim": "#b1d184",
+                        "on-surface": "#191c1c",
+                        "surface-container-high": "#e7e8e7",
+                        "background": "#f9f9f8",
+                        "surface-container-highest": "#e1e3e2",
+                        "on-background": "#191c1c",
+                        "outline-variant": "#bfc8c8",
+                        "surface": "#f9f9f8",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "unit": "8px",
+                        "stack-sm": "8px",
+                        "margin-desktop": "40px",
+                        "stack-md": "16px",
+                        "container-max": "1200px",
+                        "stack-lg": "32px",
+                        "section-gap": "64px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Manrope"],
+                        "headline-md": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "body-lg": ["Manrope"],
+                        "label-md": ["Manrope"],
+                        "headline-lg": ["Manrope"],
+                        "headline-lg-mobile": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "1.3", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen flex flex-col justify-center items-center p-margin-mobile md:p-margin-desktop bg-background relative overflow-hidden">
+<div class="absolute inset-0 z-0 opacity-40 mix-blend-multiply" data-alt="A soft, blurred background image featuring a tranquil, misty landscape in the early morning. The color palette is dominated by muted sage greens, pale morning blues, and soft off-whites, creating a calming, restorative atmosphere suitable for a mental wellness app. The lighting is diffused and gentle, with no harsh contrasts or sharp edges, evoking a sense of clarity and peace." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDswkNydGLQvMHaEOIItyubXwSQA-r0iMtRqn35TFiF4xqMkx_tb6mHKVldI3azO84sOekv8i-zaYG8XuCm8krw2CTg2TDFpPiGlLsuRuGyy3AWLOuP0c5HCPOdTYDv4vpXUkW4yPoPjiT1irxifS4uaRU3iAOhk7KnE__TO2nIeUIpQi7Ru7nPFmz2zuSBB3__RWG7b-oJHgxGh_gqoOww2BVnZRV2TxzfHOtcSYmt5Xt7IIpZVVCAtTIj2CPL_ZW0WE0AY3dNWwU'); background-size: cover; background-position: center;">
+</div>
+<main class="w-full max-w-md z-10 flex flex-col items-center bg-surface-container-lowest/80 backdrop-blur-xl p-stack-lg rounded-2xl shadow-[0_20px_40px_rgba(12,82,82,0.08)] border border-surface-variant/50">
+<div class="flex items-center gap-2 mb-stack-lg">
+<span class="material-symbols-outlined text-primary text-[32px]">fiber_manual_record</span>
+<span class="font-body-lg text-body-lg font-semibold text-on-surface tracking-tight">Healing</span>
+</div>
+<div class="text-center w-full mb-stack-lg">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mb-stack-sm">Mulai Perjalanan Pemulihanmu</h1>
+<p class="font-body-md text-body-md text-outline">Masuk untuk melanjutkan progres Anda.</p>
+</div>
+<form class="w-full flex flex-col gap-stack-md">
+<div class="flex flex-col gap-stack-sm">
+<label class="font-label-md text-label-md text-on-surface-variant" for="email">Email</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline-variant">mail</span>
+<input class="w-full bg-surface text-on-surface border border-outline-variant rounded-lg py-3 pl-12 pr-4 focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition-all font-body-md text-body-md placeholder:text-outline-variant/70" id="email" placeholder="nama@email.com" type="email"/>
+</div>
+</div>
+<div class="flex flex-col gap-stack-sm">
+<div class="flex justify-between items-center">
+<label class="font-label-md text-label-md text-on-surface-variant" for="password">Kata Sandi</label>
+<a class="font-label-md text-label-md text-primary hover:text-primary-container transition-colors" href="#">Lupa sandi?</a>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline-variant">lock</span>
+<input class="w-full bg-surface text-on-surface border border-outline-variant rounded-lg py-3 pl-12 pr-4 focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition-all font-body-md text-body-md placeholder:text-outline-variant/70" id="password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-lg font-label-md text-label-md font-bold mt-stack-sm hover:bg-primary-container hover:shadow-md active:scale-[0.98] transition-all flex items-center justify-center gap-2" type="button">
+<span>Masuk</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</form>
+<div class="mt-section-gap w-full text-center">
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Belum punya akun? 
+                <a class="text-primary font-semibold hover:underline decoration-2 underline-offset-4 transition-all" href="#">Daftar sekarang</a>
+</p>
+</div>
+</main>
+</body></html>

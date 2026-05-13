@@ -1,0 +1,25 @@
+{
+  "name": "stitch-mindful-attention-recovery-backend",
+  "version": "1.0.0",
+  "description": "Backend for Healing app with user auth, challenges, pet care, and AI mentor",
+  "main": "authServer.js",
+  "scripts": {
+    "start": "node authServer.js",
+    "mobile": "node mobileServer.js",
+    "dev": "node authServer.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6"
+  },
+  "keywords": [
+    "healing",
+    "cognitive",
+    "backend",
+    "nodejs",
+    "mobile"
+  ],
+  "author": "",
+  "license": "ISC"
+}
